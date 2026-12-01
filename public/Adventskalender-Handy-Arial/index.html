@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="de-CH">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5ccd2">
+  <meta name="description" content="24 Türchen voller Liebe. Jeden Tag ein kleiner Grund, warum du mir so viel bedeutest.">
+  <title>24 Türchen voller Liebe · Für dich</title>
+  <link rel="icon" href="assets/herz.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="messages.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <svg class="svg-library" aria-hidden="true"><symbol id="heart" viewBox="0 0 48 48"><path d="M24 41C19 36 5 27 5 15C5 3 21 3 24 14C27 3 43 3 43 15C43 27 29 36 24 41Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol></svg>
+  <div class="snow" aria-hidden="true"></div>
+  <div class="page">
+    <header class="hero">
+      <div class="hero-art" aria-hidden="true"></div>
+      <div class="hero-copy">
+        <p class="brand">Für dich <svg><use href="#heart"/></svg></p>
+        <p class="nav-line">Unser Advent <span>│</span> Mit Liebe gemacht</p>
+        <h1>24 Türchen voller Liebe</h1>
+        <div class="ornament"><svg><use href="#heart"/></svg></div>
+        <p class="subtitle">Jeden Tag ein kleiner Grund, warum du mir so viel bedeutest.</p>
+      </div>
+    </header>
+    <main class="calendar-layout">
+      <section class="calendar-section" aria-label="Deine 24 Adventstürchen">
+        <div class="calendar" id="calendar"></div>
+        <p class="calendar-hint" id="progress" aria-live="polite">Wähle ein Türchen. Eine kleine Liebe wartet auf dich.</p>
+        <p class="storage-note" id="storage-note" hidden>Dein Browser kann die geöffneten Türchen gerade nicht speichern. Die Briefe kannst du trotzdem lesen.</p>
+      </section>
+      <aside class="letter" id="latest" aria-label="Dein zuletzt geöffneter Liebesbrief">
+        <div class="ribbon" aria-hidden="true"></div>
+        <div class="letter-content" id="latest-content">
+          <p class="day-label" id="latest-day">Für dich</p>
+          <div class="ornament"><svg><use href="#heart"/></svg></div>
+          <h2 id="latest-title">Ein bisschen Vorfreude</h2>
+          <p class="message" id="latest-text">Ab dem 1. Dezember wartet jeden Tag ein neuer Liebesbrief auf dich.</p>
+          <svg class="love-heart"><use href="#heart"/></svg>
+          <p class="signoff">Schön, dass es dich gibt.</p>
+        </div>
+      </aside>
+    </main>
+    <footer><span></span><p>24 kleine Liebesbriefe. Nur für dich.</p><svg><use href="#heart"/></svg></footer>
+  </div>
+  <dialog id="letter-dialog" aria-labelledby="modal-title" aria-describedby="modal-text">
+    <article class="modal-paper">
+      <button class="close" id="close-dialog" aria-label="Liebesbrief schliessen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+      <p class="day-label" id="modal-day"></p>
+      <div class="ornament"><svg><use href="#heart"/></svg></div>
+      <h2 id="modal-title"></h2>
+      <p class="message" id="modal-text"></p>
+      <svg class="love-heart"><use href="#heart"/></svg>
+      <p class="signoff">Schön, dass es dich gibt.</p>
+      <button class="keep" id="keep-letter">Im Herzen behalten</button>
+    </article>
+  </dialog>
+  <p class="toast" id="toast" role="status" hidden></p>
+  <noscript><p class="no-script">Bitte aktiviere JavaScript, um deine 24 Liebesbriefe zu öffnen.</p></noscript>
+</body>
+</html>
