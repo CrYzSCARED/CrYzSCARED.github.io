@@ -7,29 +7,101 @@ window.ADVENT_CONFIG = {
   unlockByDate: true,
   storageKey: 'liebesadvent-2026-v1',
   messages: [
-    { title: 'Dein grosses Herz', text: 'Ich schätze an dir, wie liebevoll du mit anderen umgehst. Mit dir fühlt sich jeder Tag ein bisschen wärmer an.' },
-    { title: 'Dein Lächeln', text: 'Dein Lächeln ist einer meiner liebsten Anblicke. Es macht selbst einen ganz gewöhnlichen Tag zu etwas Schönem.' },
-    { title: 'Bei dir bin ich ich', text: 'Bei dir muss ich mich nicht verstellen. Ich darf einfach ich sein, mit all meinen Ecken und Kanten. Das bedeutet mir unglaublich viel.' },
-    { title: 'Du hörst wirklich zu', text: 'Ich liebe es, dass du nicht nur meine Worte hörst, sondern auch das, was dahintersteckt. Bei dir fühle ich mich verstanden.' },
-    { title: 'Unser Lachen', text: 'Mit dir kann ich über die kleinsten Dinge lachen. Diese albernen, unperfekten Momente mit dir gehören zu meinen liebsten.' },
-    { title: 'Eine Umarmung von dir', text: 'Manchmal braucht es keine grossen Worte. Eine Umarmung von dir, und die Welt fühlt sich wieder ein bisschen leichter an.' },
-    { title: 'Die kleinen Dinge', text: 'Ich sehe die kleinen Dinge, die du tust. Deine Aufmerksamkeit, deine lieben Worte, deine Zeit. Nichts davon ist für mich selbstverständlich.' },
-    { title: 'Dein Mut', text: 'Ich bewundere dich dafür, dass du deinen Weg gehst, auch wenn nicht immer alles einfach ist. Ich glaube an dich und bin gern an deiner Seite.' },
-    { title: 'Zusammen still sein', text: 'Mit dir ist sogar Stille schön. Wir müssen nicht immer etwas sagen oder erleben. Manchmal ist dein Dasein schon alles, was ich brauche.' },
-    { title: 'Deine Begeisterung', text: 'Ich mag dieses Leuchten in deinen Augen, wenn du von etwas erzählst, das dir wichtig ist. Ich könnte dir dabei ewig zuhören.' },
-    { title: 'Du machst Alltag schön', text: 'Ein Spaziergang, etwas kochen oder einfach nebeneinander sitzen: Mit dir werden aus kleinen Alltagsmomenten Dinge, auf die ich mich freue.' },
-    { title: 'Deine Ehrlichkeit', text: 'Ich schätze, dass du ehrlich zu mir bist. Dass wir miteinander reden können und uns dabei immer ein Stück besser kennenlernen.' },
-    { title: 'Mein Lieblingsmensch', text: 'Wenn etwas Schönes passiert, möchte ich es dir erzählen. Wenn etwas schwer ist, möchte ich zu dir. Du hast einen ganz besonderen Platz in meinem Leben.' },
-    { title: 'Du darfst durchatmen', text: 'Heute eine kleine Erinnerung: Du musst nicht immer stark sein oder alles schaffen. Du bist auch an müden Tagen genauso liebenswert.' },
-    { title: 'Deine eigene Art', text: 'Ich mag dich nicht, weil du perfekt bist. Ich mag deine ganz eigene Art, die Welt zu sehen, zu lachen und du selbst zu sein.' },
-    { title: 'Zeit mit dir', text: 'Von all den Dingen, die man verschenken kann, ist gemeinsame Zeit mein liebstes. Ich freue mich auf viele weitere kleine Abenteuer mit dir.' },
-    { title: 'Ich bin stolz auf dich', text: 'Auch die Schritte, die niemand sonst sieht, zählen. Ich sehe, wie viel du gibst, und ich hoffe, du bist genauso stolz auf dich, wie ich es bin.' },
-    { title: 'Ein kleines Versprechen', text: 'Ich möchte dich weiter kennenlernen, dir zuhören und mit dir wachsen. Und dir immer wieder zeigen, wie viel du mir bedeutest.' },
-    { title: 'Ein Kuss für später', text: 'Dieses Türchen ist ein kleiner Kuss für zwischendurch. Den richtigen bekommst du, sobald wir uns wiedersehen. Ich freue mich schon darauf.' },
-    { title: 'Danke für dein Vertrauen', text: 'Dass du deine Gedanken, Wünsche und auch deine Sorgen mit mir teilst, bedeutet mir viel. Danke, dass ich dir so nah sein darf.' },
-    { title: 'Du fehlst mir', text: 'Es gibt diese kleinen Momente, in denen ich etwas sehe und denke: Das wäre mit dir noch schöner. Genau dann merke ich, wie gern ich dich bei mir habe.' },
-    { title: 'So viel liegt vor uns', text: 'Ich freue mich auf Orte, die wir noch entdecken, Gespräche bis spät in die Nacht und Erinnerungen, von denen wir heute noch gar nichts wissen.' },
-    { title: 'Mein schönstes Geschenk', text: 'Das Schönste an dieser Weihnachtszeit passt in keine Geschenkbox. Es ist das Glück, dich in meinem Leben zu haben.' },
-    { title: 'Du. Immer wieder du.', text: '24 Türchen reichen gar nicht für all die Gründe, warum ich dich so schätze. Danke für dein Herz, dein Lachen und unsere Zeit. Frohe Weihnachten, mein Schatz. Ich liebe dich.' }
-  ]
+  {
+    "title": "Dein Herz",
+    "text": "Ich liebe es, wie lieb du zu anderen bist. Du hast so ein gutes Herz und genau das schätze ich so an dir. Ich bin einfach froh, dass ich dich habe."
+  },
+  {
+    "title": "Dein Lächeln",
+    "text": "Ich liebe dein Lächeln. Wenn ich dich lachen sehe, muss ich selber direkt mitlachen. Du machst meinen Tag einfach besser."
+  },
+  {
+    "title": "Bei dir kann ich ich sein",
+    "text": "Bei dir muss ich mich nicht verstellen. Ich kann einfach so sein, wie ich bin. Danke, dass du mich genau so magst."
+  },
+  {
+    "title": "Du hörst mir zu",
+    "text": "Danke, dass du mir zuhörst, auch wenn ich manchmal viel rede oder selber nicht weiss, was mit mir los ist. Mit dir kann ich über alles reden."
+  },
+  {
+    "title": "Mit dir lachen",
+    "text": "Ich liebe es, wenn wir zusammen über irgendeinen Blödsinn lachen. Wir brauchen gar nicht viel, um eine gute Zeit zu haben. Hauptsache du bist dabei."
+  },
+  {
+    "title": "Ich will dich umarmen",
+    "text": "Am liebsten würde ich dich gerade in den Arm nehmen und gar nicht mehr loslassen. Bei dir fühle ich mich einfach wohl."
+  },
+  {
+    "title": "Ich merke mir das",
+    "text": "Auch die kleinen Sachen, die du für mich machst, bedeuten mir viel. Eine liebe Nachricht von dir reicht manchmal schon. Danke, dass du an mich denkst."
+  },
+  {
+    "title": "Ich glaube an dich",
+    "text": "Ich weiss, dass nicht immer alles einfach ist. Aber ich glaube an dich und bin für dich da. Du musst nicht alles alleine schaffen."
+  },
+  {
+    "title": "Einfach bei dir sein",
+    "text": "Wir müssen nicht immer etwas unternehmen. Einfach neben dir liegen und nichts machen ist für mich auch schön. Ich bin einfach gerne bei dir."
+  },
+  {
+    "title": "Ich höre dir gerne zu",
+    "text": "Ich mag es, wenn du mir von etwas erzählst, das dich glücklich macht. Vor allem, wenn du dabei so richtig begeistert bist. Das ist einfach süss."
+  },
+  {
+    "title": "Mit dir ist es schöner",
+    "text": "Auch ganz normale Sachen machen mit dir mehr Spass. Zusammen essen, rausgehen oder einfach zuhause bleiben. Ich freue mich auf die Zeit mit dir."
+  },
+  {
+    "title": "Danke, dass du ehrlich bist",
+    "text": "Ich schätze es, dass du mir sagst, was du denkst. Auch wenn es mal etwas ist, das nicht so einfach ist. Ich möchte, dass wir immer miteinander reden können."
+  },
+  {
+    "title": "Du bist mir so wichtig",
+    "text": "Wenn bei mir etwas passiert, will ich es dir meistens direkt erzählen. Du bist mir einfach unglaublich wichtig und ich habe dich so gerne in meinem Leben."
+  },
+  {
+    "title": "Ich bin für dich da",
+    "text": "Auch wenn du mal einen schlechten Tag hast, bin ich für dich da. Du musst bei mir nicht so tun, als wäre alles gut. Ich hab dich auch dann lieb."
+  },
+  {
+    "title": "Genau so wie du bist",
+    "text": "Ich mag deine Art und die kleinen Sachen, die dich ausmachen. Du musst dich für mich nicht ändern. Ich will dich genau so, wie du bist."
+  },
+  {
+    "title": "Mehr Zeit mit dir",
+    "text": "Ich würde am liebsten noch viel mehr Zeit mit dir verbringen. Ich freue mich jedes Mal, wenn ich dich sehe. Und meistens vermisse ich dich schon kurz danach wieder."
+  },
+  {
+    "title": "Ich bin stolz auf dich",
+    "text": "Ich sage es vielleicht nicht oft genug, aber ich bin stolz auf dich. Auf das, was du schaffst, und darauf, dass du auch an schwierigen Tagen weitermachst."
+  },
+  {
+    "title": "Du kannst auf mich zählen",
+    "text": "Ich möchte für dich da sein, so wie du für mich da bist. Dir zuhören, dich unterstützen und dich zum Lachen bringen. Du sollst wissen, wie wichtig du mir bist."
+  },
+  {
+    "title": "Ein Kuss für dich",
+    "text": "Wenn du das liest, stell dir vor, ich gebe dir gerade einen Kuss. Den echten bekommst du, wenn wir uns sehen. Darauf freue ich mich jetzt schon."
+  },
+  {
+    "title": "Danke für dein Vertrauen",
+    "text": "Danke, dass du mir so viel von dir erzählst und mir vertraust. Das bedeutet mir wirklich viel. Du kannst mit deinen Sorgen immer zu mir kommen."
+  },
+  {
+    "title": "Ich vermisse dich",
+    "text": "Manchmal denke ich einfach mitten am Tag an dich und wünsche mir, du wärst gerade hier. Ich würde dich dann am liebsten direkt sehen und fest umarmen."
+  },
+  {
+    "title": "Ich freue mich auf uns",
+    "text": "Ich freue mich auf alles, was wir noch zusammen machen. Auf neue Erinnerungen, schöne Tage und auch auf ganz normale Abende mit dir."
+  },
+  {
+    "title": "Du bist mein Geschenk",
+    "text": "Ich brauche gar kein grosses Geschenk. Dass ich dich habe und Zeit mit dir verbringen darf, macht mich schon glücklich. Danke, dass du in meinem Leben bist."
+  },
+  {
+    "title": "Ich liebe dich",
+    "text": "Frohe Weihnachten, mein Schatz. Ich hoffe, ich konnte dir mit den Türchen jeden Tag eine kleine Freude machen. Es gibt noch so viel mehr, was ich an dir liebe. Ich bin so froh, dass es dich gibt. Ich liebe dich."
+  }
+]
 };

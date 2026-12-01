@@ -50,7 +50,7 @@
     if (state.last) { renderLetter('latest', state.last); return; }
     $('latest-day').textContent = 'Für dich';
     $('latest-title').textContent = 'Ein bisschen Vorfreude';
-    $('latest-text').textContent = 'Ab dem 1. Dezember wartet jeden Tag ein neuer Liebesbrief auf dich. Öffne ein Türchen – dein letzter Brief bleibt hier für dich stehen.';
+    $('latest-text').textContent = 'Ich habe dir 24 kleine Briefe geschrieben. Ab dem 1. Dezember kannst du jeden Tag einen öffnen. Dein letzter Brief bleibt hier stehen.';
   }
   function available(day) {
     if (!config.unlockByDate) return true;
